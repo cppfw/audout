@@ -36,7 +36,7 @@ namespace audout {
 
 /**
  * @brief Listener which fills the playing buffer with audio data.
- * review: invoked when playing buffer needs more data to play
+ * It is invoked when the playing buffer needs more data to play.
  */
 class listener
 {
