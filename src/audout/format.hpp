@@ -30,7 +30,7 @@ namespace audout {
 
 /**
  * @brief Audio frame layout.
- * review: number of audio channels
+ * Enum value equals the number of audio channels.
  */
 enum class frame {
 	mono = 1,
@@ -48,8 +48,7 @@ constexpr inline unsigned num_channels(frame frame_type) noexcept
 }
 
 /**
- * @brief Audio sampling rate.
- * review: in Hz
+ * @brief Audio sampling rate in Hz.
  */
 enum class rate {
 	hz_11025 = 11025,
