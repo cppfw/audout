@@ -30,7 +30,7 @@ namespace audout {
 
 /**
  * @brief Audio frame layout.
- * Enum value equals the number of audio channels.
+ * The value defines the number of audio channels.
  */
 enum class frame {
 	mono = 1,
